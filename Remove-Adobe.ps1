@@ -1,4 +1,4 @@
-# Adobe Creative Cloud Complete Removal Script
+﻿# Adobe Creative Cloud Complete Removal Script
 # Run as Administrator for best results
 
 param(
